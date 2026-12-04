@@ -1,0 +1,6 @@
+{
+	"name": "MyLocalMySQL",
+	"properties": {
+		"type": "SelfHosted"
+	}
+}
